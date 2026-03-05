@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>About | AREA 312</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Navigasi (SAMA SEPERTI DI ATAS) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: #000; color: #fff; min-height: 100vh; display: flex; justify-content: center; align-items: center; }
+        .bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.95)), url('background2.png'); background-size: cover; z-index: -1; }
+        
+        nav { position: fixed; top: 25px; width: 100%; display: flex; justify-content: center; z-index: 100; }
+        .nav-container { background: rgba(15, 15, 15, 0.7); backdrop-filter: blur(15px); border: 1px solid rgba(193, 163, 95, 0.4); padding: 10px 40px; border-radius: 50px; display: flex; gap: 30px; }
+        .nav-container a { text-decoration: none; color: #aaa; font-size: 11px; letter-spacing: 3px; font-family: 'Cinzel', serif; position: relative; padding: 5px 0; transition: 0.4s; }
+        .nav-container a:hover, .nav-container a.active { color: #c1a35f; text-shadow: 0 0 15px rgba(193, 163, 95, 0.8); }
+        .nav-container a::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 0; height: 1px; background: #c1a35f; transition: 0.4s; transform: translateX(-50%); }
+        .nav-container a:hover::after, .nav-container a.active::after { width: 100%; }
+
+        .content-box { max-width: 700px; padding: 60px; border: 1px solid rgba(193,163,95,0.2); background: rgba(5,5,5,0.8); text-align: center; border-radius: 10px; }
+        h2 { font-family: 'Cinzel', serif; color: #c1a35f; font-size: 2rem; margin-bottom: 20px; letter-spacing: 5px; }
+        p { line-height: 1.8; opacity: 0.8; font-size: 0.95rem; }
+    </style>
+</head>
+<body>
+    <div class="bg"></div>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html">HOME</a>
+            <a href="about.html" class="active">ABOUT</a>
+            <a href="member.html">MEMBER</a>
+            <a href="leaders.html">LEADERS</a>
+            <a href="chaos.html">CHAOS</a>
+        </div>
+    </nav>
+    <div class="content-box">
+        <h2>THE LEGACY</h2>
+        <p>AREA 312 bukan sekadar nama, melainkan tempat berkumpulnya jiwa-jiwa yang menolak tunduk pada aturan palsu. Di sini, kami membangun kejayaan dengan loyalitas sebagai mata uang utama.</p>
+    </div>
+</body>
+</html>

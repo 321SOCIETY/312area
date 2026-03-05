@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AREA 312 | THE DYNASTY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: #000; color: #fff; height: 100vh; overflow: hidden; }
+        
+        /* Background */
+        .bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('background1.png'); background-size: cover; z-index: -1; }
+
+        /* Modern Navigation Menu */
+        nav { position: fixed; top: 25px; width: 100%; display: flex; justify-content: center; z-index: 100; }
+        .nav-container { 
+            background: rgba(15, 15, 15, 0.7); 
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(193, 163, 95, 0.4); 
+            padding: 10px 40px; 
+            border-radius: 50px; 
+            display: flex; 
+            gap: 30px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5), inset 0 0 10px rgba(193, 163, 95, 0.1);
+        }
+        .nav-container a { 
+            text-decoration: none; 
+            color: #aaa; 
+            font-size: 11px; 
+            letter-spacing: 3px; 
+            font-weight: bold; 
+            font-family: 'Cinzel', serif; 
+            position: relative;
+            padding: 5px 0;
+            transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-container a:hover, .nav-container a.active { 
+            color: #c1a35f; 
+            text-shadow: 0 0 15px rgba(193, 163, 95, 0.8);
+        }
+        .nav-container a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 1px;
+            background: #c1a35f;
+            transition: 0.4s;
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px #c1a35f;
+        }
+        .nav-container a:hover::after, .nav-container a.active::after { width: 100%; }
+
+        /* Content Home */
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .crown-grid { display: flex; gap: 15px; margin-bottom: 30px; }
+        .crown-circle { width: 95px; height: 95px; border-radius: 50%; border: 2px solid #c1a35f; overflow: hidden; box-shadow: 0 0 20px rgba(193, 163, 95, 0.4); }
+        .crown-circle img { width: 100%; height: 100%; object-fit: cover; filter: sepia(0.3); }
+        h1 { font-family: 'Cinzel', serif; font-size: 3.5rem; letter-spacing: 12px; color: #fff; margin-bottom: 5px; text-shadow: 0 0 20px rgba(255,255,255,0.1); }
+        .subtitle { font-size: 0.8rem; letter-spacing: 6px; color: #c1a35f; text-transform: uppercase; font-weight: 300; }
+        .divider { width: 200px; height: 1px; background: linear-gradient(90deg, transparent, #c1a35f, transparent); margin: 30px 0; }
+        .footer { position: absolute; bottom: 30px; font-size: 9px; letter-spacing: 4px; color: #444; }
+    </style>
+</head>
+<body>
+    <div class="bg"></div>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="active">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="member.html">MEMBER</a>
+            <a href="leaders.html">LEADERS</a>
+            <a href="chaos.html">CHAOS</a>
+        </div>
+    </nav>
+    <div class="hero">
+        <div class="crown-grid">
+            <div class="crown-circle"><img src="on1.jpg"></div>
+            <div class="crown-circle"><img src="on2.jpg"></div>
+            <div class="crown-circle"><img src="on3.jpg"></div>
+            <div class="crown-circle"><img src="on4.jpg"></div>
+        </div>
+        <h1>AREA 312</h1>
+        <p class="subtitle">THE SUPREME DYNASTY</p>
+        <div class="divider"></div>
+        <div class="footer">EST 2026 • CREATED BY AR3CLXYZ</div>
+    </div>
+</body>
+</html>
